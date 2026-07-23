@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Python virtual env
+venv/
+env/
+.venv/
+
+# Database
+*.db
+*.sqlite
+data/
+
+# ML models (large files)
+*.keras
+*.h5
+*.pkl
+*.zip
+models/saved/
+
+# Build output
+dist/
+build/
+.next/
+
+# Environment files
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
