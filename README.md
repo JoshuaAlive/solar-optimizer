@@ -62,6 +62,13 @@ Open **http://localhost:5173**
 - Go to **Settings** → configure solar panel, battery, city, appliances
 - Go to **Dashboard** → click **Run Pipeline Now**
 
+## 🔧 Recent Updates
+
+- Restored the missing `data/` directory (`nasa_fetcher.py`, `household_model.py`, `synthetic_dataset.py`) for the ML Engine.
+- Patched `nasa_fetcher.py` with missing helper methods (`get_solar_irradiance_profile`, `_synthetic_clear_sky_curve`).
+- Patched `household_model.py` with the missing `get_24h_profile` method.
+- Fixed a `KeyError` payload bug between the NestJS backend and Python ML Engine to ensure smooth pipeline execution.
+
 ## 🎨 Features
 
 - 🌤️ **Solar forecast** — 24h line chart with NASA data or synthetic curve
