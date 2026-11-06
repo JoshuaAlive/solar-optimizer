@@ -50,8 +50,10 @@ const cards = [
 
 export default function SummaryCards({ forecast }: Props) {
   // Battery level is inside hourlyData, not a top-level field
+  // Dynamically grab the battery percentage for the current real-world hour
+  const currentHour = new Date().getHours();
   const batteryPct = forecast?.hourlyData
-    ? forecast.hourlyData[0]?.battery_pct
+    ? forecast.hourlyData[currentHour]?.battery_pct
     : null;
 
   return (
